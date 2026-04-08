@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Alice",
+    "email": "alice@example.com",
+    "password": null,
+    "role": "user"
+  },
+  {
+    "id": 2,
+    "name": "Bob",
+    "email": "bob@example.com",
+    "password": null,
+    "role": "user"
+  },
+  {
+    "id": 3,
+    "name": "saif",
+    "email": "bitrabhuvan29@gmail.com",
+    "password": "saif1233",
+    "role": "user"
+  },
+  {
+    "id": 4,
+    "name": "ayaz1213",
+    "email": "ayaz123@gmail.com",
+    "password": "ayaz123",
+    "role": "admin"
+  },
+  {
+    "id": 5,
+    "name": "rahul",
+    "email": "bitrabhuvan29@gmail.com",
+    "password": "rahul123",
+    "role": "user"
+  },
+  {
+    "id": 6,
+    "name": "bhuvan2929",
+    "email": "bitrabhuvan29@gmail.com",
+    "password": "12345",
+    "role": "user"
+  }
+]
